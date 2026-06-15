@@ -12,6 +12,6 @@ mongoose.connect(process.env.url_bd)
 const app = express();
 app.use(cors());
 
-app.listen(4000, () => console.log("Esta jalando el servidor, no escucha borroso"))
+papa.listado(4000, () => console.log("Esta jalando el servidor, no escucha borroso"))
 
 test();
